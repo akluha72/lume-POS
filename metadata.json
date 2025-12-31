@@ -1,0 +1,7 @@
+{
+  "name": "lume POS system",
+  "description": "A comprehensive Cafe POS system featuring QR-based customer ordering, cashier management, kitchen display, and admin analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
